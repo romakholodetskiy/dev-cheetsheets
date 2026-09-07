@@ -44,5 +44,6 @@ make di-full                      # все три сразу
 ## См. также
 
 - [../symfony/](../symfony/) — antifraud
+- [../cron/](../cron/) — как задачи skg попадают в crontab и почему это иногда не так, как в репозитории
 - [../code-quality/skg.md](../code-quality/skg.md)
 - [../phpunit/](../phpunit/)

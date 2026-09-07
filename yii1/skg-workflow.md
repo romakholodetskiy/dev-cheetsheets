@@ -248,9 +248,14 @@ APP_KAFKA_CONSUMER_GROUP                    # monolith
 APP_MICRO_SERVICE_EVENT_BUS_TOPIC           # events
 APP_ESB_PLAYER_SYNC_TOPIC_NAME              # player_events
 APP_ESB_PLAYER_GAME_PLAY_SYNC_TOPIC_NAME    # player_game_events
+APP_ESB_GAME_CATALOG_SYNC_TOPIC_NAME        # game_catalog_events
 APP_ESB_PAYMENT_SYNC_TOPIC_NAME             # payment_events
 APP_ESB_OPERATION_SYNC_TOPIC_NAME           # operation_events
 APP_ESB_GT_EVENT_TOPIC_NAME                 # game_transactions
+APP_ESB_PLAYER_SYNC_IS_ENABLED=true
+APP_ESB_PAYMENT_SYNC_IS_ENABLED=true
+APP_ESB_PLAYER_GAME_PLAY_SYNC_IS_ENABLED=true
+APP_ESB_GAME_CATALOG_SYNC_IS_ENABLED=true
 ```
 
 Эти же топики читает antifraud — см. [../kubernetes/kafka.md](../kubernetes/kafka.md).

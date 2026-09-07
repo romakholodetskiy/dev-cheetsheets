@@ -70,3 +70,4 @@ kubectl rollout restart deploy/<name>           # перезапустить с�
 - [../docker/](../docker/) — то же самое, но локально в Compose
 - [../postgres/](../postgres/) — psql и SQL без привязки к кластеру
 - [../symfony/messenger.md](../symfony/messenger.md) — Messenger поверх Kafka/Rabbit
+- [../cron/app-differences.md](../cron/app-differences.md) — CronJob antifraud vs классический cron skg

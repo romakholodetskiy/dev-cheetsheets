@@ -12,6 +12,7 @@
 | [`phpunit/`](phpunit/) | [Основы](phpunit/phpunit-basics.md), [все assert'ы](phpunit/assertions.md), [моки и тест-дублёры](phpunit/test-doubles.md), [тесты antifraud](phpunit/antifraud.md) |
 | [`symfony/`](symfony/) | [`bin/console`](symfony/console.md), [Messenger + Kafka/Rabbit](symfony/messenger.md) |
 | [`yii1/`](yii1/) | [`yiic`](yii1/yii1-console.md), [Makefile / Docker / тесты skg](yii1/skg-workflow.md) |
+| [`cron/`](cron/) | [`/etc/crontab` vs `crontab -e`, Ansible-managed crontab](cron/os-crontab.md), [Yii1 vs Symfony vs Kubernetes CronJob](cron/app-differences.md) |
 | [`php/`](php/) | [Composer](php/composer.md) |
 | [`postgres/`](postgres/) | [Подключение](postgres/connect.md), [psql](postgres/psql-cli.md), [SQL](postgres/queries.md), [таблицы](postgres/table-management.md), [дампы](postgres/backup-restore.md), [роли](postgres/databases-users.md) |
 | [`docker/`](docker/) | [Основы](docker/docker-basics.md), [Compose](docker/docker-compose.md), [очистка и сборка](docker/images-containers-cleanup-and-build.md), [SSH](docker/ssh-remote.md) |
@@ -39,6 +40,7 @@
 | Написать тест с моками | [phpunit/test-doubles.md](phpunit/test-doubles.md) |
 | Вспомнить нужный assert | [phpunit/assertions.md](phpunit/assertions.md) |
 | Прогнать миграции | [symfony/console.md](symfony/console.md) / [yii1/yii1-console.md](yii1/yii1-console.md) |
+| Крон вроде есть, а не выполняется | [cron/README.md](cron/README.md) |
 | Проверить стиль только своих файлов | [code-quality/README.md](code-quality/README.md) |
 | Конфликт версий в composer | [php/composer.md](php/composer.md) |
 

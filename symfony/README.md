@@ -43,4 +43,5 @@ php bin/console debug:router        # какой контроллер отвеч
 - [../phpunit/](../phpunit/) — тесты в antifraud
 - [../code-quality/](../code-quality/) — ECS, PHPStan
 - [../kubernetes/](../kubernetes/) — запуск команд на stage
+- [../cron/](../cron/) — расписание antifraud (k8s CronJob) vs классический cron у skg
 - [../yii1/](../yii1/) — то же самое для монолита skg
